@@ -1,0 +1,53 @@
+Pool HR :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 30
+ Leased addresses               : 5
+ Excluded addresses             : 4
+ Pending event                  : none
+
+ 1 subnet is currently in the pool
+ Current index        IP address range                    Leased/Excluded/Total
+ 192.168.10.1         192.168.10.1     - 192.168.10.30     5    / 4     / 30
+
+Pool FINANCE :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 30
+ Leased addresses               : 5
+ Excluded addresses             : 4
+ Pending event                  : none
+
+ 1 subnet is currently in the pool
+ Current index        IP address range                    Leased/Excluded/Total
+ 192.168.10.33        192.168.10.33    - 192.168.10.62     5    / 4     / 30
+
+Pool IT :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 30
+ Leased addresses               : 5
+ Excluded addresses             : 4
+ Pending event                  : none
+
+ 1 subnet is currently in the pool
+ Current index        IP address range                    Leased/Excluded/Total
+ 192.168.10.65        192.168.10.65    - 192.168.10.94     5    / 4     / 30
+Router#show ip dhcp binding
+IP address       Client-ID/              Lease expiration        Type
+                 Hardware address
+192.168.10.2     00E0.B026.0080           --                     Automatic
+192.168.10.3     00E0.A3E0.C60E           --                     Automatic
+192.168.10.4     0002.4AE8.D812           --                     Automatic
+192.168.10.5     0060.5CD9.3378           --                     Automatic
+192.168.10.6     00E0.A382.3DBA           --                     Automatic
+192.168.10.35    0090.0CE2.39DB           --                     Automatic
+192.168.10.36    0005.5ED4.D475           --                     Automatic
+192.168.10.37    0006.2A54.4587           --                     Automatic
+192.168.10.38    0060.3E8E.6C56           --                     Automatic
+192.168.10.34    0009.7C5B.1E5D           --                     Automatic
+192.168.10.66    00D0.D3B9.50E1           --                     Automatic
+192.168.10.67    000D.BD76.AB54           --                     Automatic
+192.168.10.68    00D0.586B.7493           --                     Automatic
+192.168.10.69    0050.0F7D.269E           --                     Automatic
+192.168.10.70    0060.2F9E.217C           --                     Automatic
